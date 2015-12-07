@@ -1,8 +1,8 @@
 Welcome to the Alf-Reference-Implementation wiki!
 
-* [[Unit Resolution]]
+* [[Unit Management]]
 
-* [[Unit Execution]]
+* [[Command Line Scripts]]
 
-* [[Samples]]
+* [[Sample Code]]
 
