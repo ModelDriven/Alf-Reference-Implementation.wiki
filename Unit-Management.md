@@ -3,7 +3,7 @@ as files. Units may refer to each other by name, and such references are then re
 to the corresponding files. Certain kinds of units (activity definitions and active class
 definitions) are then executable.
 
-# Unit Resolution
+## Unit Resolution
 
 During the static semantic analysis of a unit, if an element of
 another unit is referenced, then that unit is parsed into memory on demand from
@@ -14,7 +14,7 @@ Each Alf unit is expected to be contained in a single file, and each such file
 must contain exactly one Alf unit. The files are contained in a directory
 structure based on the qualified names of the units.
 
-## The Model Directory
+### The Model Directory
 
 All user unit files corresponding to a single "user model" should be placed in
 a <em>model directory</em> structured as described above. By default, the model directory
@@ -54,7 +54,7 @@ units from the Alf library). Note, however, that any elements imported
 into a unit are also available to all subunits without those subunits having to
 also import them.
 
-## The Library Directory
+### The Library Directory
 
 The _library directory_ contains Alf unit definitions for the fUML
 Foundational Model Library and the Alf Standard Model Library. These units
@@ -72,7 +72,7 @@ Subunits of `PrimitiveBehaviors` are then found in the corresponding subdirector
 
 <tt>Libraries/Alf/Library/PrimitiveBehaviors</tt>
 
-## The UML Library Directory
+### The UML Library Directory
 
 The _UML library directory_ contains compiled versions of the fUML Foundational
 Model Library and Alf Standard Model Library implementations, as Eclipse UML2 files.
@@ -81,7 +81,7 @@ directory is the _UML/Libraries_ subdirectory of the installation
 directory, but this may be changed using a command line option or by setting the
 _UML_LIB_ environment variable.
 
-# Unit Execution
+## Unit Execution
 
 To be executable, a unit must be the definition of either an activity with no 
 parameters or a non-abstract active class with a classifier behavior. 
