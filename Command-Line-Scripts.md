@@ -1,4 +1,9 @@
-# Command Line Scripts
+There are three scripts available that may be used from the command line:
+
+* `alf` to execute an Alf unit using the fUML Reference Implementation.
+* `alfc` to compile an Alf unit to an Eclipse UML2 file.
+* `fuml` to execute an Eclipse UML2 file using Moka.
+
 ## `alf`: Model execution using the fUML Reference Implementation
 
 A model can be executed from the command line using the `alf` shell 
