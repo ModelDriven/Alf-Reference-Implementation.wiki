@@ -1,7 +1,11 @@
+Since this implementation is not embedded in a UML tool, Alf units are managed
+as files. Units may refer to each other by name, and such references are then resolved
+to the corresponding files. Certain kinds of units (activity definitions and active class
+definitions) are then executable.
+
 # Unit Resolution
 
-Since this implementation is not embedded in a UML tool, Alf units are managed
-as files. During the static semantic analysis of a unit, if an element of
+During the static semantic analysis of a unit, if an element of
 another unit is referenced, then that unit is parsed into memory on demand from
 the file corresponding to the unit in order to continue the checking of the
 original unit.
@@ -76,3 +80,47 @@ These files must be kept together in one directory. By default, the UML library
 directory is the _UML/Libraries_ subdirectory of the installation
 directory, but this may be changed using a command line option or by setting the
 _UML_LIB_ environment variable.
+
+# Unit Execution
+
+To be executable, a unit must be the definition of either an activity with no 
+parameters or a non-abstract active class with a classifier behavior. 
+Execution of such a unit proceeds as follows (see also the [[Command Line Scripts]]
+used to initiate unit compilation and execution):
+
+1. The specified unit is parsed into an abstract syntax representation. Any units imported by 
+the specified unit are also, recursively, parsed. If there is a syntax error, this is reported and 
+processing ends.
+_(Note: Since units cannot be "pre-compiled" when using the fUML Reference Implementation,
+the entire content of the library directory are parsed and loaded on
+each execution. When using the Eclipse implementation, the pre-compiled library models in the
+UML library directory are used instead.)_
+
+2. All parsed units are checked for violations of the abstract syntax
+constraints defined in the Alf specification. If there are any constraint
+violations, they are reported and processing ends. Constraint violation messages 
+take the form 
+
+   _`constraintName`_ `in` _`fileName`_ `at line` _`m`_`, column` _`n`_
+
+   The _`constraintName`_ is the name of the violated constraint, as given in
+the Alf specification. _(Note 1: Some constraints have additional conditions
+implemented over what is currently given in the specification. Note 2: If the
+fileName has a suffix of the form `<...>`, then the constraint
+violation happened in a template instantiation. This should only happen if the
+error actually exists in the template being instantiated.)_
+
+3. All parsed units are mapped to fUML. If the fUML Reference Implementation is being used,
+this mapping is to an in-memory representation. If the Eclipse UML2 implementation is being
+used, the fUML output is written to an Eclipse UML2 file.
+_(Note: If a mapping error occurs, processing ends. However, if there are no constrain violations, 
+mapping should always succeed, so a mapping failure indicates a system implementation error.)_
+
+4. If the fUML Reference Implementation is being used, the unit is executed immediately after
+compilation. If the Eclipse UML2 implementation is being used, then the output Eclipse UML2 file
+can be executed after compilation. In either case, on execution, an execution environment is 
+created at a fUML locus, and the unit mapping is executed in this environment. The console is used 
+for standard input and output. Execution tracing is at the specified debug level, to the console and 
+the file <tt>alf.log</tt> (unless this configuration is changed in `log4j.properties`). 
+_(Note: Execution tracing is currently only available for the fUML Reference Implementation.)_
+
