@@ -1,6 +1,10 @@
-The latest packged distribution of the implmentation is available in the 
-[`dist`](https://github.com/ModelDriven/Alf-Reference-Implementation/tree/master/dist)
-directory.
+## Licensing
+
+Data Access Technology, Inc. is copyright owner of the source code for this implementation. For licensing terms, see the file [`LICENSING.txt`](https://github.com/ModelDriven/Alf-Reference-Implementation/blob/master/dist/LICENSING.txt).
+
+## Distribution
+
+The latest packaged distribution of the implementation is available in the [`dist`](https://github.com/ModelDriven/Alf-Reference-Implementation/tree/master/dist) directory.
 
 Within this directory, the file `alf.zip` unzips into the installation directory for Alf. 
 The installation directory includes Unix (BASH) shell scripts and DOS batch files for running Alf. 
