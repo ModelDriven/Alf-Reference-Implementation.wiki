@@ -8,4 +8,5 @@ Welcome to the Alf Reference Implementation wiki. The following information is a
 * [[Sample Code]] - Instructions for running sample Alf code provided with the implementation.
 
 ## Developer Guide
-* [[Release Management]] - Information on release versioning and repository branches.
+* [[Production Releases]] - Information on production release versioning.
+* [[Repository Branches] - Information on the repository branch structure.
