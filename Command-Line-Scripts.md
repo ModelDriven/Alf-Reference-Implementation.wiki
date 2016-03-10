@@ -95,8 +95,8 @@ extension removed).
 `-l` _`path`_
 
 Sets the library directory location to _`path`_. If this option is not
-given and the `UML_LIB` environment variable is set, then the value of `UML_LIB` is 
-used as the library directory location. Otherwise, the default of `UML/Libraries`
+given and the `ALF_LIB` environment variable is set, then the value of `ALF_LIB` is 
+used as the library directory location. Otherwise, the default of `Libraries`
 is used.
 
 `-m` _`path`_
@@ -145,8 +145,8 @@ The allowable _`options`_ are
 `-l` _`path`_
 
 Sets the library directory location to _`path`_. If this option is not
-given and the `UML_LIB` environment variable is set, then the value of `UML_LIB` is 
-used as the library directory location. Otherwise, the default of `UML/Libraries`
+given and the `ALF_LIB` environment variable is set, then the value of `ALF_LIB` is 
+used as the library directory location. Otherwise, the default of `Libraries`
 is used.
 
 `-u` _`path`_
