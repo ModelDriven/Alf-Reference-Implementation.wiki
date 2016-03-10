@@ -9,4 +9,4 @@ Welcome to the Alf Reference Implementation wiki. The following information is a
 
 ## Developer Guide
 * [[Production Releases]] - Information on production release versioning.
-* [[Repository Branches] - Information on the repository branch structure.
+* [[Repository Branches]] - Information on the repository branch structure.
