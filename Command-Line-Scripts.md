@@ -156,5 +156,4 @@ expected to be found in this directory. If this option is not given, the default
 
 `-v`
 
-Sets verbose mode, in which status messages are printed about parsing and other
-processing steps leading up to execution.
+Sets verbose mode, in which status messages are printed about processing steps leading up to execution.
