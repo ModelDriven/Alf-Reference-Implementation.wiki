@@ -14,4 +14,4 @@ Welcome to the Alf Reference Implementation wiki. The following information is a
 
 ## Language Reference
 * [Alf v1.1 Specification](https://www.omg.org/spec/ALF/1.1/PDF) - The formal specification for the Alf v1.1 language standard.
-* [[Alf v1.1 Language Reference Guide]] - An informal tutorial guide to the Alf language.
+* [Alf v1.1 Language Reference Guide](https://github.com/ModelDriven/Alf-Reference-Implementation/blob/master/org.modeldriven.alf/doc/Alf%20v1.1%20Language%20Reference%20Guide.pdf) - An informal tutorial guide to the Alf language.
