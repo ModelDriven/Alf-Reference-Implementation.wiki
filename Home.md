@@ -13,5 +13,5 @@ Welcome to the Alf Reference Implementation wiki. The following information is a
 * [[Repository Branches]] - Information on the repository branch structure.
 
 ## Language Reference
-* [https://www.omg.org/spec/ALF/1.1](Alf v1.1 Specification) - The formal specification for the Alf v1.1 language standard.
+* [Alf v1.1 Specification](https://www.omg.org/spec/ALF/1.1/PDF) - The formal specification for the Alf v1.1 language standard.
 * [[Alf v1.1 Language Reference Guide]] - An informal tutorial guide to the Alf language.
